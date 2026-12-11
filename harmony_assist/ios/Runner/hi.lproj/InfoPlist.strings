@@ -1,0 +1,4 @@
+NSMicrophoneUsageDescription = "इस ऐप को ऑडियो तक पहुंचने के लिए अनुमति की आवश्यकता है...";
+NSContactsUsageDescription = "इस ऐप को संपर्कों तक पहुंचने के लिए अनुमति की आवश्यकता है...";
+NSCalendarsUsageDescription = "इस ऐप को कैलेंडर तक पहुंचने के लिए अनुमति की आवश्यकता है...";
+PermissionGroupNotification = "इस ऐप को नोटिफिकेशन तक पहुंचने के लिए अनुमति की आवश्यकता है...";

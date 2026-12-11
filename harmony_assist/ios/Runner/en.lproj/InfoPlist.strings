@@ -1,0 +1,4 @@
+NSMicrophoneUsageDescription = "This app requires permission to access audio...";
+NSContactsUsageDescription = "This app requires permission to access contacts...";
+NSCalendarsUsageDescription = "This app requires permission to access calendar...";
+PermissionGroupNotification = "This app requires permission to access notifications...";

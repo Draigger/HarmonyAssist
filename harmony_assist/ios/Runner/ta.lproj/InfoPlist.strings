@@ -1,0 +1,4 @@
+NSMicrophoneUsageDescription = "இந்த பயன்பாட்டிற்கு ஆடியோவை அணுக அனுமதி தேவை...";
+NSContactsUsageDescription = "இந்த பயன்பாட்டிற்கு தொடர்புகளை அணுக அனுமதி தேவை...";
+NSCalendarsUsageDescription = "இந்த பயன்பாட்டிற்கு காலெண்டரை அணுக அனுமதி தேவை...";
+PermissionGroupNotification = "இந்த பயன்பாட்டிற்கு அறிவிப்புகளை அணுக அனுமதி தேவை...";

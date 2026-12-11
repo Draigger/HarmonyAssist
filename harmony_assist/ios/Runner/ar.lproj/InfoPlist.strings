@@ -1,0 +1,4 @@
+NSMicrophoneUsageDescription = "يتطلب هذا التطبيق إذنًا للوصول إلى الصوت...";
+NSContactsUsageDescription = "يتطلب هذا التطبيق إذنًا للوصول إلى جهات الاتصال...";
+NSCalendarsUsageDescription = "يتطلب هذا التطبيق إذنًا للوصول إلى التقويم...";
+PermissionGroupNotification = "يتطلب هذا التطبيق إذنًا للوصول إلى الإشعارات...";

@@ -1,0 +1,4 @@
+NSMicrophoneUsageDescription = "이 앱은 오디오에 액세스하려면 권한이 필요합니다...";
+NSContactsUsageDescription = "이 앱은 연락처에 접근하기 위한 권한이 필요합니다...";
+NSCalendarsUsageDescription = "이 앱은 캘린더에 접근하기 위한 권한이 필요합니다...";
+PermissionGroupNotification = "이 앱은 알림에 접근하기 위한 권한이 필요합니다...";

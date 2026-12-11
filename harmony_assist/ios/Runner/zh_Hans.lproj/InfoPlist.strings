@@ -1,0 +1,4 @@
+NSMicrophoneUsageDescription = "此应用程序需要访问音频的权限...";
+NSContactsUsageDescription = "此应用程序需要访问联系人的权限...";
+NSCalendarsUsageDescription = "此应用程序需要访问日历的权限...";
+PermissionGroupNotification = "此应用程序需要访问通知的权限...";

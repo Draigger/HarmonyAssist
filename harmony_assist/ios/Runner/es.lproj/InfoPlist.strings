@@ -1,0 +1,4 @@
+NSMicrophoneUsageDescription = "Esta aplicación requiere permiso para acceder al audio...";
+NSContactsUsageDescription = "Esta aplicación requiere permiso para acceder a los contactos...";
+NSCalendarsUsageDescription = "Esta aplicación requiere permiso para acceder al calendario...";
+PermissionGroupNotification = "Esta aplicación requiere permiso para acceder a las notificaciones...";
