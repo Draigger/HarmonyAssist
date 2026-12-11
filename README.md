@@ -8,11 +8,17 @@
 
 *Aapka Saathi — your companion.* Made in India 🇮🇳
 
+📄 **Peer-reviewed research:** published in *AIP Conference Proceedings* (Scopus-indexed) · cited by IGI Global
+
+[![DOI](https://img.shields.io/badge/DOI-10.1063%2F5.0285926-1F6FEB?style=for-the-badge)](https://doi.org/10.1063/5.0285926)
+[![AIP Conference Proceedings](https://img.shields.io/badge/AIP-Conf.%20Proc.%203297-0B3D91?style=for-the-badge)](https://pubs.aip.org/aip/acp/article-abstract/3297/1/090016/3369762/Evolution-of-assistive-technology-applications)
+[![Scopus indexed](https://img.shields.io/badge/Scopus-Indexed-E9711C?style=for-the-badge)](https://doi.org/10.1063/5.0285926)
+[![Cited by IGI Global](https://img.shields.io/badge/Cited%20by-IGI%20Global-2E7D32?style=for-the-badge)](https://www.igi-global.com/gateway/chapter/414895)
+
 [![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-%3E%3D3.0-0175C2?logo=dart&logoColor=white)](https://dart.dev)
 [![Firebase](https://img.shields.io/badge/Firebase-Auth%20%7C%20Firestore%20%7C%20Storage-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com)
 [![Built with FlutterFlow](https://img.shields.io/badge/Built%20with-FlutterFlow-4B39EF)](https://flutterflow.io)
-[![Published research](https://img.shields.io/badge/Research-AIP%20Conf.%20Proc.%203297-blue)](https://doi.org/10.1063/5.0285926)
 
 **[▶ Watch the app demo](#demo-video)**
 
@@ -50,20 +56,28 @@ The work behind the app was peer-reviewed and published by the **American Instit
 
 ## Research publication
 
+> [!IMPORTANT]
 > **"Evolution of assistive technology applications featuring innovative solution 'Harmony Assist'"**
-> *AIP Conference Proceedings*, Vol. 3297, 090016 (2025). American Institute of Physics, Scopus-indexed.
+>
+> *AIP Conference Proceedings*, Vol. 3297, 090016 (2025) · American Institute of Physics · Scopus-indexed
+>
+> DOI: [10.1063/5.0285926](https://doi.org/10.1063/5.0285926)
 
-| Resource | Link |
-|---|---|
-| DOI | [10.1063/5.0285926](https://doi.org/10.1063/5.0285926) |
-| AIP Publishing (abstract) | [pubs.aip.org](https://pubs.aip.org/aip/acp/article-abstract/3297/1/090016/3369762/Evolution-of-assistive-technology-applications) |
-| NASA ADS / Harvard | [2025AIPC.3297i0016S](https://ui.adsabs.harvard.edu/abs/2025AIPC.3297i0016S/abstract) |
-| ResearchGate | [share.google/PdkrKIeG3wE1PHdmx](https://share.google/PdkrKIeG3wE1PHdmx) |
-| **Cited by** (IGI Global, Indonesia) | [igi-global.com/gateway/chapter/414895](https://www.igi-global.com/gateway/chapter/414895) |
+<p align="center">
+  <a href="https://pubs.aip.org/aip/acp/article-abstract/3297/1/090016/3369762/Evolution-of-assistive-technology-applications"><img src="https://img.shields.io/badge/Read%20on-AIP%20Publishing-0B3D91?style=for-the-badge" alt="Read on AIP Publishing" /></a>
+  <a href="https://doi.org/10.1063/5.0285926"><img src="https://img.shields.io/badge/DOI-10.1063%2F5.0285926-1F6FEB?style=for-the-badge" alt="DOI 10.1063/5.0285926" /></a>
+  <a href="https://ui.adsabs.harvard.edu/abs/2025AIPC.3297i0016S/abstract"><img src="https://img.shields.io/badge/NASA%20ADS-Harvard-5C2D91?style=for-the-badge" alt="NASA ADS / Harvard" /></a>
+  <a href="https://share.google/PdkrKIeG3wE1PHdmx"><img src="https://img.shields.io/badge/ResearchGate-Paper-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
+</p>
+
+> [!NOTE]
+> **Cited by:** a chapter published by **IGI Global** (Indonesia). [View the citing chapter →](https://www.igi-global.com/gateway/chapter/414895)
 
 <details>
-<summary>Cite this work (BibTeX)</summary>
-https://doi.org/10.1063/5.0285926
+<summary><b>Cite this work (BibTeX)</b></summary>
+
+DOI: https://doi.org/10.1063/5.0285926
+
 ```bibtex
 @inproceedings{harmonyassist2025,
   title     = {Evolution of assistive technology applications featuring innovative solution 'Harmony Assist'},
