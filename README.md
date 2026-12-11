@@ -14,6 +14,8 @@
 [![Built with FlutterFlow](https://img.shields.io/badge/Built%20with-FlutterFlow-4B39EF)](https://flutterflow.io)
 [![Published research](https://img.shields.io/badge/Research-AIP%20Conf.%20Proc.%203297-blue)](https://doi.org/10.1063/5.0285926)
 
+**[▶ Watch the app demo](#demo-video)**
+
 </div>
 
 ---
@@ -77,7 +79,15 @@ https://doi.org/10.1063/5.0285926
 
 ## Demo video
 
-A full walkthrough of the app is in [`Project-app-video/Harmony-assist.mp4`](Project-app-video/Harmony-assist.mp4). GitHub plays the file in the browser. You can also download it.
+<div align="center">
+
+<a href="https://github.com/Draigger/HarmonyAssist/blob/main/Project-app-video/Harmony-assist.mp4" title="Watch the Harmony Assist demo">
+  <img src="docs/demo-thumbnail.png" alt="Harmony Assist app demo video (2:43). Click to watch." width="800" />
+</a>
+
+**[▶ Watch the demo](https://github.com/Draigger/HarmonyAssist/blob/main/Project-app-video/Harmony-assist.mp4)** · [⬇ Download MP4](https://github.com/Draigger/HarmonyAssist/raw/main/Project-app-video/Harmony-assist.mp4) (2:43, 38.8 MB)
+
+</div>
 
 
 ## Features
@@ -162,6 +172,8 @@ HarmonyAssist/
 │   ├── firebase/                  # Firestore/Storage rules, indexes, Cloud Functions
 │   ├── android/  ios/  web/       # Platform runners
 │   └── pubspec.yaml
+├── docs/
+│   └── demo-thumbnail.png         # README video preview
 ├── Project-app-video/
 │   └── Harmony-assist.mp4         # App demo video
 └── Research-Publications/
