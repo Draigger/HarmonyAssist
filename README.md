@@ -25,6 +25,7 @@
 - [About](#about)
 - [Research publication](#research-publication)
 - [Demo video](#demo-video)
+- [Screenshots](#screenshots)
 - [Features](#features)
 - [Tech stack](#tech-stack)
 - [Project structure](#project-structure)
@@ -89,6 +90,25 @@ https://doi.org/10.1063/5.0285926
 
 </div>
 
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="docs/screenshots/login.png" alt="Login & guest access" width="200" /><br /><sub><b>Login & guest access</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/categories.png" alt="Feature categories" width="200" /><br /><sub><b>Feature categories</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/aac-icons.png" alt="AAC icon board" width="200" /><br /><sub><b>AAC icon board</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/speak-sentence.png" alt="Speak this sentence" width="200" /><br /><sub><b>Speak this sentence</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="docs/screenshots/maps-doctor.png" alt="Maps, doctor & feedback" width="200" /><br /><sub><b>Maps, doctor & feedback</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/home.png" alt="Home dashboard" width="200" /><br /><sub><b>Home dashboard</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/book-appointment.png" alt="Book an appointment" width="200" /><br /><sub><b>Book an appointment</b></sub></td>
+    <td align="center" width="25%"><img src="docs/screenshots/appointment-details.png" alt="Appointment details" width="200" /><br /><sub><b>Appointment details</b></sub></td>
+  </tr>
+</table>
+
+<sub>Screens captured from the demo video.</sub>
 
 ## Features
 
@@ -173,9 +193,11 @@ HarmonyAssist/
 │   ├── android/  ios/  web/       # Platform runners
 │   └── pubspec.yaml
 ├── docs/
-│   └── demo-thumbnail.png         # README video preview
+│   ├── demo-thumbnail.png         # README video preview
+│   └── screenshots/               # App screenshots for the README
 ├── Project-app-video/
-│   └── Harmony-assist.mp4         # App demo video
+│   ├── Harmony-assist.mp4         # App demo video
+│   └── images/                    # Frames captured from the video
 └── Research-Publications/
     └── Research-Publications.txt  # Publication details and links
 ```
