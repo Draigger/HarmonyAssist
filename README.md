@@ -60,7 +60,7 @@ The work behind the app was peer-reviewed and published by the **American Instit
 
 <details>
 <summary>Cite this work (BibTeX)</summary>
-
+https://doi.org/10.1063/5.0285926
 ```bibtex
 @inproceedings{harmonyassist2025,
   title     = {Evolution of assistive technology applications featuring innovative solution 'Harmony Assist'},
@@ -78,6 +78,7 @@ The work behind the app was peer-reviewed and published by the **American Instit
 ## Demo video
 
 A full walkthrough of the app is in [`Project-app-video/Harmony-assist.mp4`](Project-app-video/Harmony-assist.mp4). GitHub plays the file in the browser. You can also download it.
+
 
 ## Features
 
